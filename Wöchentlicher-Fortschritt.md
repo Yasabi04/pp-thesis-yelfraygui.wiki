@@ -49,7 +49,7 @@
       <td>
         <ul>
           <li>Implementierung eines einfachen Frontends mit (Platzhalter-) Dokumenten</li>
-<li></li>
+<li>Erste Tests mit Rendering von PDF-Dokumenten mithilfe von PDF.js</li>
         </ul>
       </td>
     </tr>
