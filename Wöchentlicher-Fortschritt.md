@@ -1,7 +1,7 @@
 <table>
 <thead>
   <tr>
-    <th class="tg-0pky"></th>
+    <th class="tg-0pky">Test</th>
     <th class="tg-0pky"></th>
   </tr></thead>
 <tbody>
