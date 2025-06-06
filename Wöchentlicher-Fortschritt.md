@@ -15,8 +15,10 @@
 <li>Zielgruppenanalyse</li>
 <li>User Stories</li>
 </td></tr>
-    <tr><td>3</td>
-<td>Inhalt 3</td></tr>
+    <tr><td>3</td><td>
+<li>Inhalt 1</li>
+<li>Inhalt 2</li>
+</td></tr>
     <tr><td>4</td><td>Inhalt 4</td></tr>
     <tr><td>5</td><td>Inhalt 5</td></tr>
     <tr><td>6</td><td>Inhalt 6</td></tr>
