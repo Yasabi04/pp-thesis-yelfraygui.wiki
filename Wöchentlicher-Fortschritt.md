@@ -38,8 +38,9 @@
       <td>4</td>
       <td>
         <ul>
-          <li>Konzeption erster Datenabfragen mithilfe von KI</li>
-          <li>Ideensammlung für API-Einbindung (z. B. zur Aktualität von Dokumenten)</li>
+<li>Sammeln von Projekttiteln und Forschungsfragen</li>
+          <li>Sammeln von Alternativen zu KI-Übersetzungen</li>
+          <li>Ideensammlung für API-Einbindung (s. DeepL)</li>
         </ul>
       </td>
     </tr>
@@ -47,8 +48,8 @@
       <td>5</td>
       <td>
         <ul>
-          <li>Implementierung eines einfachen Frontends mit Platzhalter-Dokumenten</li>
-          <li>Einbindung erster statischer JSON-Dateien für Testübersetzungen</li>
+          <li>Implementierung eines einfachen Frontends mit (Platzhalter-) Dokumenten</li>
+<li></li>
         </ul>
       </td>
     </tr>
@@ -56,8 +57,8 @@
       <td>6</td>
       <td>
         <ul>
-          <li>Test der Dokumentübersetzung (Deutsch/Englisch/Arabisch)</li>
-          <li>Beginn der Backend-Planung (z. B. FastAPI für Dokumentverwaltung)</li>
+          <li>Test von statischen Texten mithilfe von DeepL-API</li>
+          <li>Beginn der Backend Planung</li>
         </ul>
       </td>
     </tr>
@@ -65,8 +66,7 @@
       <td>7</td>
       <td>
         <ul>
-          <li>Erste Backend-Funktion zur Dokumentbereitstellung</li>
-          <li>Vorbereitung auf Usability-Test mit Zielgruppe</li>
+          <li>Server-seitige Implementierung von API-Abfragen</li>
         </ul>
       </td>
     </tr>
