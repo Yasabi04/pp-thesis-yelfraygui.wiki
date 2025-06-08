@@ -1,4 +1,4 @@
-## Mehrsprachigkeit mit API Einbindung
-## Mehrsprachigkeit mit stat. JSON Dateien
+## Mehrsprachigkeit mit DeepL API Einbindung
+## Leichte Sprache
 ## Dokumentenanzeige
-## Newsfeed
+## (Text-To-Speach)
