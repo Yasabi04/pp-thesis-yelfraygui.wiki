@@ -67,7 +67,7 @@
       <td>7</td>
       <td>
         <ul>
-          <li>Server-seitige Implementierung von API-Abfragen</li>
+          <li>(Test) Server-seitige Implementierung von API-Abfragen</li>
         </ul>
       </td>
     </tr>
