@@ -4,4 +4,4 @@
 ## Übersetzen mithilfe von DeepL API
 ## Rechtlicher Aspekt: Nutzung fremder APIs​
 ## Datensicherheit: Wer hat Zugriff auf bereitgestellte Daten?​
-## Darstellung eines PDF Dokuments
+## Integration von KI für Handlungsanweisungen
