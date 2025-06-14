@@ -2,4 +2,5 @@
 
 ## Übersetzungen
 ### DeepL-API
-## (ollama)
+## Handlungsanweisungen
+### (ollama)
