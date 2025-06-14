@@ -1,5 +1,3 @@
-# Technologien
-
 ## Übersetzungen
 ### DeepL-API
 ## Handlungsanweisungen
