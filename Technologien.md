@@ -2,5 +2,4 @@
 
 ## Übersetzungen
 ### DeepL-API
-
-## 
+## (ollama)
