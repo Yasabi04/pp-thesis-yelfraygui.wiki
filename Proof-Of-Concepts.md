@@ -4,7 +4,7 @@
 
 Die Dokumentenübersetzung soll per einfachem Mausclick des Nutzer gestartet werden, sodass der Nutzer Nutzer aus einer Auswahl von Sprachen wählen kann.
 Stakeholder:
-Nutzer
+* Nutzer
 
 ### Scope:
 
@@ -25,9 +25,10 @@ Ansprechbare API von DeepL
 ## Leichte Sprache
 ### Problem:
 
-Die Dokumentenübersetzung soll per einfachem Mausclick des Nutzer gestartet werden, sodass der Nutzer Nutzer aus einer Auswahl von Sprachen wählen kann.
+Die Dokumentenübersetzung soll neben verschiedenen Sprachen auch Leichte Sprache unterstützen um Personen mit eingeschränkten Deutsch-Kenntnissen zu unterstützen/fördern.
 Stakeholder:
-Nutzer
+* Nutzer, mit mangelnden Deutschkenntnissen.
+* Nutzer, die bereits Deutsch lernen.
 
 ### Scope:
 
