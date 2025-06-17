@@ -68,7 +68,6 @@
       <td>
         <ul>
           <li>(Test) Server-seitige Implementierung von API-Abfragen</li>
-          <li></li>
         </ul>
       </td>
     </tr>
@@ -78,6 +77,7 @@
         <ul>
           <li>Aufstellen der POCs</li>
           <li>Aufstellen von Technologien</li>
+          <li>Sammeln von kontextrelevanten Quellen + Informationen</li>
         </ul>
       </td>
     </tr>
