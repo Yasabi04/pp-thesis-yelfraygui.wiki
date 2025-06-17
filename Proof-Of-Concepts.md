@@ -27,8 +27,11 @@ Ansprechbare API von DeepL
 
 Die Dokumentenübersetzung soll neben verschiedenen Sprachen auch Leichte Sprache unterstützen um Personen mit eingeschränkten Deutsch-Kenntnissen zu unterstützen/fördern.
 Stakeholder:
-* Nutzer, mit mangelnden Deutschkenntnissen.
-* Nutzer, die bereits Deutsch lernen.
+* Nutzer, mit Grundkenntnissen der deutschen Sprache.
+* Menschen mit Autismus
+* Menschen mit Legasthenie
+* Ältere Menschen
+* demenzkranke Menschen
 
 ### Scope:
 
