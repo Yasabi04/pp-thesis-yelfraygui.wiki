@@ -67,14 +67,31 @@ Das Extrahieren einer Erklärung von Daten aus einem Dokument (Wie?)
 
 ### Resources:
 
-Ansprechbare API von DeepL
+* Ansprechbare API von SUMM AI
+* Ansprechen von server-seitigen KI-Dienst
 
 ### Success Criteria:
 
-* Der Client kann ein Dokument erfolgreich auswählen und dies dem Server mitteilen.
-* Der Server empfängt Dokument und sendet dieses an API.
-* Der Client erhält eine Bestätigung der erfolgreichen Übertragung.
+* Dem Client werden hierarchisch seine nächsten Schritte aufgezählt
+* Der Client hat durch die Anweisung ein besseres Vertsändnis für den Dokumentenaufbau
 
-## (Text-To-Speach)
+## (Text-To-Speech)
+### Problem:
 
-***
+Nutzer sollen per Mausklick die Möglichkeit haben, ein Dokument oder ausgewählte Textabschnitte in eine gewünschte Sprache zu übersetzen und sich das Ergebnis vorlesen zu lassen. Dabei sollen sie aus einer Liste unterstützter Sprachen wählen können.
+### Stakeholder:
+* Nutzer
+
+### Scope:
+
+Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die Auswahl einzelner Textabschnitte und das Hochladen von Dokumenten + Empfang (und sichere Speicherung der Ergebnisse auf der Server-Seite + evtl. Einbindung von Datenbank).
+
+### Resources:
+
+* Deepl API für Übersetzungen
+* Talkify, text-to-speech.js
+
+### Success Criteria:
+
+* Die übersetzte Version wird dem Nutzer auf Anfrage vorgelesen
+(* Ausgewählte Passagen können markiert, übersetzt und gespeichert werden)
