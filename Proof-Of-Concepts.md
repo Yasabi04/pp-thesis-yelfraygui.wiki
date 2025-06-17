@@ -3,7 +3,7 @@
 ### Problem:
 
 Die Dokumentenübersetzung soll per einfachem Mausclick des Nutzer gestartet werden, sodass der Nutzer Nutzer aus einer Auswahl von Sprachen wählen kann.
-Stakeholder:
+### Stakeholder:
 * Nutzer
 
 ### Scope:
@@ -26,7 +26,7 @@ Ansprechbare API von DeepL
 ### Problem:
 
 Die Dokumentenübersetzung soll neben verschiedenen Sprachen auch Leichte Sprache unterstützen um Personen mit eingeschränkten Deutsch-Kenntnissen zu unterstützen/fördern.
-Stakeholder:
+### Stakeholder:
 * Nutzer, mit Grundkenntnissen der deutschen Sprache.
 * Menschen mit Autismus
 * Menschen mit Legasthenie
@@ -35,7 +35,35 @@ Stakeholder:
 
 ### Scope:
 
-Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die Auswahl einzelner Textabschnitte und das Hochladen von Dokumenten + Empfang (und sichere Speicherung der Ergebnisse auf der Server-Seite + evtl. Einbindung von Datenbank).
+Das Testen der Dokumenten-/Textübertragung vom Server an DeepL-API. Zudem die Auswahl einzelner Textabschnitte und das Hochladen von Dokumenten + Empfang (und sichere Speicherung der Ergebnisse auf der Server-Seite + evtl. Einbindung von Datenbank).
+
+### Resources:
+
+* Ansprechbare API von SUMM API
+* Nutzen von KI-Dienst der auf privatem Server läuft (s. ollama)
+### Success Criteria:
+
+* TODO
+
+***
+
+
+## Dokumentenanzeige
+
+***
+
+
+## Handlungsanweisungen
+
+### Problem:
+
+Auch nach einer korrekten Übersetzung kann es für Nutzer immer noch zu Verständnisproblemen kommen. Mithilfe eines (generierten) Leitfadens kann dem Nutzer das Arbeiten erleichtert werden.
+### Stakeholder:
+* Nutzer mit Vesrtändnisproblemen
+
+### Scope:
+
+Das Extrahieren einer Erklärung von Daten aus einem Dokument (Wie?)
 
 ### Resources:
 
@@ -46,8 +74,7 @@ Ansprechbare API von DeepL
 * Der Client kann ein Dokument erfolgreich auswählen und dies dem Server mitteilen.
 * Der Server empfängt Dokument und sendet dieses an API.
 * Der Client erhält eine Bestätigung der erfolgreichen Übertragung.
-## Dokumentenanzeige
-## Handlungsanweisungen
+
 ## (Text-To-Speach)
 
 ***
