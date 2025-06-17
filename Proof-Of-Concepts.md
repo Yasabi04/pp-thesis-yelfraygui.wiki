@@ -89,7 +89,7 @@ Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die A
 ### Resources:
 
 * Deepl API für Übersetzungen
-* Talkify, text-to-speech.js
+* Talkify, text-to-speech.js (es gibt vieeele JS Libraries)
 
 ### Success Criteria:
 
