@@ -2,25 +2,22 @@
 
 Problem:
 
-Die Dateiübertragung vom Client zum Server soll ermöglicht werden, sodass Fotos und Videos zuverlässig vom Client hochgeladen und auf dem Server gespeichert werden können.
+Die Dokumentenübersetzung soll per einfachem Mausclick des Nutzer gestartet werden, sodass der Nutzer Nutzer aus einer Auswahl von Sprachen wählen kann.
 Stakeholder:
-
-    Service-Nutzer
+Nutzer
 
 Scope:
 
-Das Testen eines der Dateiübertragung zwischen Client und Server. Zudem die Auswahl und das Hochladen von Dateien (Fotos und Videos) von der Client-Seite, Empfang und sichere Speicherung der Dateien auf der Server-Seite und die Bestätigung der erfolgreichen Übertragung an den Client.
+Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die Auswahl einzelner Textabschnitte und das Hochladen von Dokumenten + Empfang (und sichere Speicherung der Ergebnisse auf der Server-Seite).
 Resources:
 
-    HTTP-Client
-    HTTP-Server mit erreichbarem Speicherplatz
-    Testdaten
+Ansprechbare API von DeepL
 
 Success Criteria:
 
-    Der Client kann eine Datei erfolgreich auswählen und an den Server übertragen.
-    Der Server empfängt und speichert die Datei korrekt und vollständig.
-    Der Client erhält eine Bestätigung der erfolgreichen Übertragung.
+* Der Client kann ein Dokument erfolgreich auswählen und dies dem Server mitteilen.
+* Der Server empfängt Dokument und sendet dieses an API.
+* Der Client erhält eine Bestätigung der erfolgreichen Übertragung.
 
 ## Leichte Sprache
 ## Dokumentenanzeige
