@@ -10,7 +10,7 @@ Die Dokumentenübersetzung soll per einfachem Mausclick des Nutzer gestartet wer
 
 Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die Auswahl einzelner Textabschnitte und das Hochladen von Dokumenten + Empfang (und sichere Speicherung der Ergebnisse auf der Server-Seite + evtl. Einbindung von Datenbank).
 
-### Resources:
+### Ressources:
 
 Ansprechbare API von DeepL
 
@@ -37,7 +37,7 @@ Die Dokumentenübersetzung soll neben verschiedenen Sprachen auch Leichte Sprach
 
 Das Testen der Dokumenten-/Textübertragung vom Server an DeepL-API. Zudem die Auswahl einzelner Textabschnitte und das Hochladen von Dokumenten + Empfang (und sichere Speicherung der Ergebnisse auf der Server-Seite + evtl. Einbindung von Datenbank).
 
-### Resources:
+### Ressources:
 
 * Ansprechbare API von SUMM API
 * Nutzen von KI-Dienst der auf privatem Server läuft (s. ollama)
@@ -67,7 +67,7 @@ Auch nach einer korrekten Übersetzung kann es für Nutzer immer noch zu Verstä
 
 Das Extrahieren einer Erklärung von Daten aus einem Dokument (Wie steht noch aus!)
 
-### Resources:
+### Ressources:
 
 * Ansprechen von server-seitigen KI-Dienst
 
@@ -90,7 +90,7 @@ Nutzer sollen per Mausklick die Möglichkeit haben, ein Dokument oder ausgewähl
 
 Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die Auswahl einzelner Textabschnitte und das Hochladen von Dokumenten + Empfang (und sichere Speicherung der Ergebnisse auf der Server-Seite + evtl. Einbindung von Datenbank).
 
-### Resources:
+### Ressources:
 
 * Deepl API für Übersetzungen
 * Talkify, text-to-speech.js (es gibt vieeele JS Libraries)
