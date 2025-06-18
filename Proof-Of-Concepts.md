@@ -31,7 +31,7 @@ Die Dokumentenübersetzung soll neben verschiedenen Sprachen auch Leichte Sprach
 * Menschen mit Autismus
 * Menschen mit Legasthenie
 * Ältere Menschen
-* demenzkranke Menschen
+* Demenzkranke Menschen
 
 ### Scope:
 
@@ -41,9 +41,11 @@ Das Testen der Dokumenten-/Textübertragung vom Server an DeepL-API. Zudem die A
 
 * Ansprechbare API von SUMM API
 * Nutzen von KI-Dienst der auf privatem Server läuft (s. ollama)
+
 ### Success Criteria:
 
-* TODO
+* Erfolgreiche Übersetzung von Beamten-Deutsch in Leichte Sprache
+* Vereinfachung des Textes/Inhalts
 
 ***
 
@@ -59,28 +61,30 @@ Das Testen der Dokumenten-/Textübertragung vom Server an DeepL-API. Zudem die A
 
 Auch nach einer korrekten Übersetzung kann es für Nutzer immer noch zu Verständnisproblemen kommen. Mithilfe eines (generierten) Leitfadens kann dem Nutzer das Arbeiten erleichtert werden.
 ### Stakeholder:
-* Nutzer mit Vesrtändnisproblemen
+* Nutzer mit Verständnisproblemen
 
 ### Scope:
 
-Das Extrahieren einer Erklärung von Daten aus einem Dokument (Wie?)
+Das Extrahieren einer Erklärung von Daten aus einem Dokument (Wie steht noch aus!)
 
 ### Resources:
 
-* Ansprechbare API von SUMM AI
 * Ansprechen von server-seitigen KI-Dienst
 
 ### Success Criteria:
 
 * Dem Client werden hierarchisch seine nächsten Schritte aufgezählt
-* Der Client hat durch die Anweisung ein besseres Vertsändnis für den Dokumentenaufbau
+* Der Client hat durch die Anweisung ein besseres Verständnis für den Dokumentenaufbau
 
 ## (Text-To-Speech)
 ### Problem:
 
 Nutzer sollen per Mausklick die Möglichkeit haben, ein Dokument oder ausgewählte Textabschnitte in eine gewünschte Sprache zu übersetzen und sich das Ergebnis vorlesen zu lassen. Dabei sollen sie aus einer Liste unterstützter Sprachen wählen können.
 ### Stakeholder:
-* Nutzer
+* Nutzer mit Sehschwäche
+* Nutzer mit Legasthenie
+* Nutzer, die eine Sprache lernen, aber immer noch Probleme in dieser Sprache haben
+* Pendler
 
 ### Scope:
 
