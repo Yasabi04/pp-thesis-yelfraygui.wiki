@@ -12,7 +12,7 @@ Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die A
 
 ### Ressources:
 
-Ansprechbare API von DeepL
+* Ansprechbare API von DeepL
 
 ### Success Criteria:
 
