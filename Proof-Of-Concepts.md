@@ -98,4 +98,4 @@ Das Testen der Dokumenten-/Textübertragung von Server an DeepL-API. Zudem die A
 ### Success Criteria:
 
 * Die übersetzte Version wird dem Nutzer auf Anfrage vorgelesen
-(* Ausgewählte Passagen können markiert, übersetzt und gespeichert werden)
+* Ausgewählte Passagen können markiert, übersetzt und gespeichert werden
