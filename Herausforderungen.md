@@ -5,4 +5,3 @@
 ## Rechtlicher Aspekt: Nutzung fremder APIs​
 ## Datensicherheit: Wer hat Zugriff auf bereitgestellte Daten?​
 ## Integration von KI für Handlungsanweisungen
-## Genutzte Technologien
