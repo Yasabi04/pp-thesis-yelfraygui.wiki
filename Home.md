@@ -1,4 +1,4 @@
-# Einleitung
+# Willkommen im Wiki von SETTLE!
 
 Die Ankunft in einer neuen Stadt stellt für Zuwanderer und Geflüchtete eine große Herausforderung dar – insbesondere, wenn sie mit einer unbekannten Sprache, komplexen Verwaltungsstrukturen und fehlender Orientierung konfrontiert sind. Viele wichtige Informationen und Dokumente liegen entweder  ausschließlich auf Deutsch vor oder/und sind schwer verständlich, was zu Verzögerungen bei Anträgen und Unsicherheit führen kann.
 
