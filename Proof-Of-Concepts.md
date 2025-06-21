@@ -75,7 +75,8 @@ Das Extrahieren einer Erklärung von Daten aus einem Dokument (Wie steht noch au
 
 * Dem Client werden hierarchisch seine nächsten Schritte aufgezählt
 * Der Client hat durch die Anweisung ein besseres Verständnis für den Dokumentenaufbau
-
+***
+***
 ## (Text-To-Speech)
 ### Problem:
 
