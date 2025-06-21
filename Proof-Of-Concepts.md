@@ -49,12 +49,6 @@ Das Testen der Dokumenten-/Textübertragung vom Server an DeepL-API. Zudem die A
 
 ***
 
-
-## Dokumentenanzeige
-
-***
-
-
 ## Handlungsanweisungen
 
 ### Problem:
