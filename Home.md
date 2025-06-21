@@ -7,6 +7,7 @@ Ziel dieses Praxisprojekts ist es, eine benutzerfreundliche Web-Anwendung zu ent
 Darüber hinaus können Übersetzungen und Handlungsanweisungen gespeichert werden, um so eine höhere Nutzerfreundlichkeit zu erreichen.
 
 # Kontext
+## Beteiligte Personen
 
 Prüfer: Christian Noss ([Klick mich!](https://christiannoss.de/de)) <br>
 Student: Yassin El Fraygui ([Klick mich](https://github.com/Yasabi04))
