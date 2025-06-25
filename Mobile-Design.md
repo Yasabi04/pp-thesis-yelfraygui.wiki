@@ -5,7 +5,7 @@ Aus einer Studie der TU Darmstadt aus dem Jahr 2021 geht hervor, dass etwa 80 Pr
 <table>
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/54341ccf-f16c-4f8b-a482-e8f5dd50677d" width="600"/>
+      <img src="https://github.com/user-attachments/assets/54341ccf-f16c-4f8b-a482-e8f5dd50677d" height="600"/>
     </td>
     <td>
       <ol>
