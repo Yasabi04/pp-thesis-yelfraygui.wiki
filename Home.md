@@ -6,6 +6,8 @@ Ziel dieses Praxisprojekts ist es, eine benutzerfreundliche Web-Anwendung zu ent
 
 Darüber hinaus können Übersetzungen und Handlungsanweisungen gespeichert werden, um so eine höhere Nutzerfreundlichkeit zu erreichen.
 
+
+
 # Kontext
 ## Beteiligte Personen
 
