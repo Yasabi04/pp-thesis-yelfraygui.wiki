@@ -81,5 +81,15 @@
         </ul>
       </td>
     </tr>
+    <tr>
+      <td>9</td>
+      <td>
+        <ul>
+          <li>Fertigstellen von Titel und Fragestellung</li>
+          <li>Anpassen der POCs</li>
+          <li>Festsetzung von Technologien</li>
+        </ul>
+      </td>
+    </tr>
   </tbody>
 </table>
