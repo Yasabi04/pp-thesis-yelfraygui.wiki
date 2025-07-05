@@ -1,5 +1,6 @@
 ## Übersetzungen
 ### DeepL-API
+* Was
 ## Handlungsanweisungen
 ### (ollama)
 ## Dokumentendarstellung
@@ -7,5 +8,4 @@
 ## Dokumentenverwaltung/-speicherung
 ### Prisma Postgres
 ## Leichte/Einfache Sprache
-### SUMM AI
-### (ollama)
+### ollama
