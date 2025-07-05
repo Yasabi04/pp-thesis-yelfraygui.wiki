@@ -3,5 +3,5 @@
 ## Qualität der Übersetzungen​
 ## Übersetzen mithilfe von DeepL API
 ## Rechtlicher Aspekt: Nutzung fremder APIs​
-## Datensicherheit: Wer hat Zugriff auf bereitgestellte Daten?​
 ## Integration von KI für Handlungsanweisungen
+> ### Datensicherheit: Wer hat Zugriff auf bereitgestellte Daten?​
